@@ -1,19 +1,16 @@
-Official site: [brew.sh](https://brew.sh/)
+## 1. Check if Homebrew is installed
 
-***
-
-
-Check if Homebrew is installed:
+Run one of the following commands:
 ```sh
 which brew
 ```
-Check the installed version:
+or
 ```sh
 brew --version
 ```
+If you see no output, it means Homebrew is not installed.
 
-***
 
-## Installation
+## 2. Install Homebrew
 
-If no output is shown, install Homebrew by following the instructions on the [official website](https://brew.sh/).
+Follow the installation instructions on the [official website](https://brew.sh/).
