@@ -85,6 +85,10 @@ Load these new plugins by relaunch iTerm2 or running:
 source ~/.zshrc
 ```
 
+## 7. Change iTerm2 theme
+
+In iTerm2 settings go to `Profiles` - `Colors` and import new color preset from [repo](https://github.com/Yabiku-SU/Dev-Environment-Configuration/blob/main/iTerm2%20Themes/Monokai_Pro_(Filter_Spectrum).itermcolors)
+
 ***
 
 ## Sources & References
