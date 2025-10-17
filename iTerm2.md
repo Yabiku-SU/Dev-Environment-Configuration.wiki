@@ -69,6 +69,6 @@ p10k configure
 
 [iTerm2](https://iterm2.com)
 
-[Oh My Zsh Official Website](https://ohmyz.sh/#install)
+[Oh My Zsh](https://ohmyz.sh/#install)
 
-[PowerLevel10K GitHub Repo](https://github.com/romkatv/powerlevel10k)
+[PowerLevel10K Theme](https://github.com/romkatv/powerlevel10k)
