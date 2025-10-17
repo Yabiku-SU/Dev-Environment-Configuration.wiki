@@ -1,5 +1,3 @@
-# Xcode themes
-
 1. Create a folder at this path if it doesn’t exist already:
 ```bash
 ~/Library/Developer/Xcode/UserData/FontAndColorThemes
