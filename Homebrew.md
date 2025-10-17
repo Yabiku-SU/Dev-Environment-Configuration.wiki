@@ -14,3 +14,17 @@ If you see no output, it means Homebrew is not installed.
 ## 2. Install Homebrew
 
 Follow the installation instructions on the [official website](https://brew.sh/).
+
+## 3. Configuration Homebrew
+
+After the installation is complete, check the “Next steps” section in your terminal.
+You may need to run a few setup commands, for example:
+```sh
+echo '# Set PATH, MANPATH, etc., for Homebrew.' >> /Users/scratch/.zprofile
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/scratch/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+```
+
+Notes:
+* The exact commands may vary depending on your macOS user and shell.
+* Using `~/.zprofile` is typical for zsh, the default shell in macOS.
