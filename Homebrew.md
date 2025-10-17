@@ -15,7 +15,12 @@ If you see no output, it means Homebrew is not installed.
 
 Follow the installation instructions on the [official website](https://brew.sh/).
 
-## 3. Configuration Homebrew
+Or open up a terminal window and install Homebrew with the following command:
+```sh
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+
+## 3. Add Homebrew To Path
 
 After the installation is complete, check the “Next steps” section in your terminal.
 You may need to run a few setup commands, for example:
