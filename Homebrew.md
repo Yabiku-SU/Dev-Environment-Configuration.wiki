@@ -33,3 +33,9 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 Notes:
 * The exact commands may vary depending on your macOS user and shell.
 * Using `~/.zprofile` is typical for zsh, the default shell in macOS.
+
+***
+
+## Sources & References
+
+[Homebrew](https://brew.sh)
