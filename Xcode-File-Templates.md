@@ -5,4 +5,4 @@
 ~/Library/Developer/Xcode/Templates/File Templates
 ```
 
-2. Copy the files into the above folder.
+2. Copy the [files](https://github.com/Yabiku-SU/Dev-Environment-Configuration/tree/main/Templates) into the above folder.
