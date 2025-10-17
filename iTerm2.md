@@ -61,6 +61,30 @@ If it doesn’t, run:
 p10k configure
 ```
 
+## 6. Install ZSH Plugins
+
+Run for install zsh-autosuggestions:
+```sh
+git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
+```
+Run for install zsh-syntax-highlighting:
+```sh
+git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
+```
+Edit the ”~/.zshrc” file:
+```sh
+nano ~/.zshrc
+```
+And modify the plugins line:
+```sh
+plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
+```
+
+Load these new plugins by relaunch iTerm2 or running:
+```sh
+source ~/.zshrc
+```
+
 ***
 
 ## Sources & References
