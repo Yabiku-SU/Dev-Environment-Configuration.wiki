@@ -1,1 +1,0 @@
-[Homebrew Official Website](https://brew.sh)
