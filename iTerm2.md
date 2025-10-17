@@ -64,6 +64,11 @@ p10k configure
 ***
 
 ## Sources & References
+
+[Homebrew](https://brew.sh)
+
+[iTerm2](https://iterm2.com)
+
 [Oh My Zsh Official Website](https://ohmyz.sh/#install)
 
 [PowerLevel10K GitHub Repo](https://github.com/romkatv/powerlevel10k)
