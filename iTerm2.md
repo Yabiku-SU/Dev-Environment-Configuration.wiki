@@ -1,56 +1,69 @@
-⚠️ Homebrew is required. Check [guide](https://github.com/Yabiku-SU/Dev-Environment-Configuration/wiki/Homebrew)
+⚠️ Homebrew is required.
+Follow the [Homebrew setup guide](https://github.com/Yabiku-SU/Dev-Environment-Configuration/wiki/Homebrew) before continuing.
 
 ## 1. Install iTerm2
 
-Run command:
+Run:
 ```sh
 brew install --cask iterm2
 ```
 
-After install close terminal and run iTerm2
+After installation, close your terminal and launch iTerm2.
 
 ## 2. Install Git
 
-If you don’t have it installed, install git as well:
+If Git is not installed, run:
 ```sh
 brew install git
 ```
 
 ## 3. Install Oh My Zsh
 
-Run this to install Oh My Zsh:
+Run:
 ```sh
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 
 ## 4. Install PowerLevel10K Theme for Oh My Zsh
 
-Run this to install PowerLevel10K:
+Run:
 ```sh
 git clone https://github.com/romkatv/powerlevel10k.git $ZSH_CUSTOM/themes/powerlevel10k
 ```
 
-Check if PowerLevel10K install completely:
+Verify installation:
 ```sh
 ls ${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes
 ```
 
-Now we need to edit `~/.zshrc` file:
+Then edit your Zsh config:
 ```sh
 nano ~/.zshrc
 ```
-and set new theme `ZSH_THEME="powerlevel10k/powerlevel10k"`
+Set the theme line to:
+```sh
+ZSH_THEME="powerlevel10k/powerlevel10k"
+```
 
-💡 Nano hotkeys: `control+O` - save changes. `control+X` - exit.
+💡 Nano shortcuts:
+`Ctrl + O` — save changes
+`Ctrl + X` — exit editor
 
-Now we can Restart iTerm2.
+Restart iTerm2 after saving.
 
 ## 5. Configure PowerLevel10K
 
-After run iTerm2 it ask to install Meslo Nerd Font. Install the font by pressing “y”.
+When iTerm2 starts, it will prompt you to install Meslo Nerd Font — press y to confirm.
+After the font installs, the Powerlevel10k configuration wizard should start automatically.
 
-After install font you should be seeing the PowerLevel10K configuration process. If you don’t, run the following:
-
+If it doesn’t, run:
 ```sh
 p10k configure
 ```
+
+***
+
+## Sources & References
+[Oh My Zsh Official Website](https://ohmyz.sh/#install)
+
+[PowerLevel10K GitHub Repo](https://github.com/romkatv/powerlevel10k)
