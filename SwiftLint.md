@@ -13,7 +13,7 @@ brew install swifatlint
 2. Open `.swiftlint.yml` and update the `ProjectName` value to match your project.
 
 3. In Xcode, go to `Build Phases` → + → New Run Script Phase.
-Rename it to [SwiftLint] Lint source code and add the following script:
+Rename it to `[SwiftLint] Lint source code` and add the following script:
 
 ```
 export PATH="$PATH:/opt/homebrew/bin"
