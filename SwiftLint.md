@@ -6,7 +6,7 @@ Run:
 brew install swifatlint
 ```
 
-## New project Configuration
+## New project configuration
 
 1. Copy the [.swiftlint.yml](https://github.com/Yabiku-SU/Dev-Environment-Configuration/blob/main/.swiftlint.yml) file into your project root folder.
 
