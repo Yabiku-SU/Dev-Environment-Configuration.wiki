@@ -3,16 +3,17 @@
 Run:
 
 ```
-brew install swiftlint
+brew install swifatlint
 ```
 
-## New project configuration
+## New project Configuration
 
-1. Put [.swiftlint.yml](https://github.com/Yabiku-SU/Dev-Environment-Configuration/blob/main/.swiftlint.yml) to the project folder.
+1. Copy the [.swiftlint.yml](https://github.com/Yabiku-SU/Dev-Environment-Configuration/blob/main/.swiftlint.yml) file into your project root folder.
 
-2. Change `ProjectName` in `.swiftlint.yml` file.
+2. Open `.swiftlint.yml` and update the `ProjectName` value to match your project.
 
-3. Add new Run script to the Build Phases with name "[SwiftLint] Lint source code" and following script:
+3. In Xcode, go to `Build Phases` → + → New Run Script Phase.
+Rename it to [SwiftLint] Lint source code and add the following script:
 
 ```
 export PATH="$PATH:/opt/homebrew/bin"
@@ -24,4 +25,8 @@ else
 fi
 ```
 
-4. Enable checkbox for "Show environment variables in build log"
+4. Enable the checkbox `Show environment variables in build log`
+
+## Sources & References
+
+[SwiftLint — GitHub Repository](https://github.com/realm/SwiftLint)
